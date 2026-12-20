@@ -1,5 +1,7 @@
 # Mohit Panjikar, portfolio
 
+Live at [mohitpanjikar.pages.dev](https://mohitpanjikar.pages.dev)
+
 My personal site: work experience, projects, skills and teaching. It's laid out like interview questions in a notebook, with parts you can play with.
 
 ## What's on it
@@ -39,8 +41,8 @@ Then open <http://localhost:3000>.
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Starts the development server |
-| `npm run build` | Makes a production build |
-| `npm run start` | Serves the production build |
+| `npm run build` | Builds the site as static files in `out` |
+| `npm run deploy` | Builds the site and publishes it to Cloudflare Pages |
 | `npm run lint` | Checks the code with ESLint |
 
 ## Where things are

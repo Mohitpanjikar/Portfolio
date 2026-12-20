@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Plain static files in `out`, hosted on Cloudflare Pages. No server, so images ship as they are.
+  // Static export doesn't support `cacheComponents` or `partialPrefetching`, so leave those off.
+  output: "export",
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {

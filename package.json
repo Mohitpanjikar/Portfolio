@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "deploy": "next build && npx wrangler@4 pages deploy out --project-name mohitpanjikar --branch main",
     "lint": "eslint"
   },
   "dependencies": {
