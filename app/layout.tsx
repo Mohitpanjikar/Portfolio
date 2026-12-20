@@ -17,8 +17,9 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
+// The site opens in light mode unless the visitor picked dark before.
 // Runs before first paint, so a saved theme or plain mode never flashes.
-const boot = `(function(){var r=document.documentElement;try{var t=localStorage.getItem('theme');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)r.classList.add('dark');if(localStorage.getItem('plain')==='1')r.classList.add('plain')}catch(e){}if(/[?&]plain\\b/.test(location.search))r.classList.add('plain')})()`;
+const boot = `(function(){var r=document.documentElement;try{if(localStorage.getItem('theme')==='dark')r.classList.add('dark');if(localStorage.getItem('plain')==='1')r.classList.add('plain')}catch(e){}if(/[?&]plain\\b/.test(location.search))r.classList.add('plain')})()`;
 
 const person = {
   "@context": "https://schema.org",
