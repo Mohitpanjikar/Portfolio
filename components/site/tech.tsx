@@ -72,18 +72,11 @@ export function MovingTools({ title, items, reverse }: { title: string; items: T
   );
 }
 
-/** `grid` lays logos straight on the page, `badges` is a compact row. Plain mode gets a comma-separated line. */
-export function Tools({ items, as = "grid", label }: { items: Tool[]; as?: "grid" | "badges"; label?: string }) {
+/** A compact row of logos with names. Plain mode gets a comma-separated line. */
+export function Tools({ items, label }: { items: Tool[]; label?: string }) {
   return (
     <>
       <TooltipProvider delay={120}>
-        {as === "grid" ? (
-          <ul aria-label={label} className="fun grid grid-cols-[repeat(auto-fill,minmax(100px,1fr))] gap-x-2 gap-y-4">
-            {items.map((t) => (
-              <Cell key={t.name} tool={t} />
-            ))}
-          </ul>
-        ) : (
           <ul aria-label={label} className="fun flex flex-wrap gap-x-5 gap-y-2">
             {items.map((t) => (
               <Hint key={t.name} tool={t} className="flex items-center gap-2 text-[15px] text-soft transition-colors hover:text-foreground">
@@ -91,7 +84,6 @@ export function Tools({ items, as = "grid", label }: { items: Tool[]; as?: "grid
               </Hint>
             ))}
           </ul>
-        )}
       </TooltipProvider>
       <p className="dull text-soft">{items.map((t) => t.name).join(", ")}</p>
     </>

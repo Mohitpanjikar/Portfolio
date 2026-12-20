@@ -8,8 +8,8 @@ import { copyEmail } from "./contact";
 
 const sections = [["Work", "#work"], ["Expertise", "#expertise"], ["Projects", "#projects"], ["Teaching", "#teaching"], ["Skills", "#skills"], ["Contact", "#contact"]];
 const out = [
-  ["Book a call on Topmate", links.topmate], ["LinkedIn", links.linkedin], ["GitHub", links.github], ["YouTube", links.youtube], ["Instagram", links.instagram], ["Telegram", links.telegram],
-  ["LinkFolio", projects.linkfolio.live], ["CommitChain", projects.commitchain.code], ...moreProjects.map((p) => [p.name, p.href]),
+  ["Book a call on Topmate", links.topmate], ["Download my interview notes", links.topmate], ["LinkedIn", links.linkedin], ["GitHub", links.github], ["YouTube", links.youtube], ["Instagram", links.instagram], ["Telegram", links.telegram],
+  ["CommitChain", projects.commitchain.code], ["LinkFolio", projects.linkfolio.live], ...moreProjects.map((p) => [p.name, p.href]),
 ];
 
 export function CommandMenu() {

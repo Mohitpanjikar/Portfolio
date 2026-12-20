@@ -21,11 +21,11 @@ export const jobs = [
     summary:
       "I build and improve the City Union Bank Admin Portal, and I’ve worked on 20+ of its banking modules and features. I also delivered its co-browsing end to end, so bank staff can help a customer securely in real time, and I run security testing on banking apps.",
     points: [
-      "Worked on RBAC, Audit Trail, Card Management, KFS, MITC, FAQ, Notification and Banner Management.",
-      "Delivered co-browsing with secure session management and role-based access control.",
-      "Carried out VAPT on web, mobile (Android and iOS), API and enterprise banking applications, and wrote detailed reports with clear fixes.",
-      "Found and fixed production defects, improved application performance, and supported functional testing, UAT and production deployments.",
-      "Worked with development, QA and business teams to ship secure, scalable FinTech software.",
+      "I’ve worked on RBAC, Audit Trail, Card Management, KFS, MITC, FAQ, Notification and Banner Management.",
+      "I delivered co-browsing with secure session management and role-based access control.",
+      "I carry out VAPT on web, mobile (Android and iOS), API and enterprise banking applications, and write detailed reports with clear fixes.",
+      "I find and fix production defects, improve application performance, and support functional testing, UAT and production deployments.",
+      "I work with development, QA and business teams to ship secure, scalable FinTech software.",
     ],
     logo: { src: "/logos/winjit.svg", w: 88, h: 41 },
     tools: [
@@ -46,10 +46,10 @@ export const jobs = [
     summary:
       "For one semester I taught programming and data structures and algorithms to BCA and MCA students, and mentored 1000+ students across BTech, BCA and MCA.",
     points: [
-      "Ran Design and Analysis of Algorithms on my own from start to finish: lectures, notes, the semester question paper, labs, vivas and evaluations.",
-      "Held extra technical sessions for BTech students on core computer science.",
-      "Gave sessions on on-campus and off-campus placements, what the industry expects from freshers, and Git and GitHub crash courses.",
-      "Students recognised my mentor-first approach, clear explanations and real-world focus.",
+      "I ran Design and Analysis of Algorithms on my own from start to finish: lectures, notes, the semester question paper, labs, vivas and evaluations.",
+      "I held extra technical sessions for BTech students on core computer science.",
+      "I gave sessions on on-campus and off-campus placements, what the industry expects from freshers, and Git and GitHub crash courses.",
+      "My students recognised my mentor-first approach, clear explanations and real-world focus.",
     ],
     logo: { src: "/logos/dypiu.png", w: 256, h: 121 },
     tools: [
@@ -70,7 +70,7 @@ export type Tool = { name: string; hint: string; logo?: string; icon?: Glyph; da
 
 export const software = {
   title: "Software development",
-  intro: "Full-stack work on an enterprise banking portal, from the screens to the database.",
+  intro: "I do full-stack work on an enterprise banking portal, from the screens to the database.",
   project: {
     name: "City Union Bank, Admin Portal",
     text: "An enterprise banking administration portal. I’ve worked across 20+ of its modules.",
@@ -105,7 +105,7 @@ export const software = {
 
 export const ai = {
   title: "AI engineering",
-  intro: "AI-powered applications and automation, built with Claude and Claude Code.",
+  intro: "I build AI-powered applications and automation with Claude and Claude Code.",
   points: [
     "AI-powered application development",
     "AI-assisted software engineering",
@@ -134,12 +134,12 @@ export const ai = {
 
 export const security = {
   title: "Cybersecurity and application security",
-  intro: "Vulnerability assessment and penetration testing (VAPT) for web, Android and iOS apps, APIs and enterprise banking systems.",
+  intro: "I do vulnerability assessment and penetration testing (VAPT) for web, Android and iOS apps, APIs and enterprise banking systems.",
   // To add a client logo, put the file in public/logos and set `logo` like City Union Bank's.
   engagements: [
-    { name: "HFCB", text: "Android application VAPT", icon: "android", logo: { src: "/logos/hfcb.svg", w: 680, h: 340 } },
-    { name: "Utkarsh Small Finance Bank", text: "VAPT", icon: "web", logo: { src: "/logos/utkarsh.png", w: 50, h: 50, plate: "#5a1aa0" } },
-    { name: "City Union Bank", text: "Admin Portal security assessment and related security work", icon: "web", logo: { src: "/logos/city-union-bank.svg", w: 324, h: 309 } },
+    { name: "HFCB", text: "I carried out VAPT on the Android app", icon: "android", logo: { src: "/logos/hfcb.svg", w: 680, h: 340 } },
+    { name: "Utkarsh Small Finance Bank", text: "I carried out VAPT", icon: "web", logo: { src: "/logos/utkarsh.png", w: 50, h: 50, plate: "#5a1aa0" } },
+    { name: "City Union Bank", text: "I assessed the Admin Portal’s security and did related security work", icon: "web", logo: { src: "/logos/city-union-bank.svg", w: 324, h: 309 } },
   ] as { name: string; text: string; icon: Glyph; logo?: Logo }[],
   points: [
     "Web application penetration testing",
@@ -186,7 +186,7 @@ export const security = {
 export const projects = {
   linkfolio: {
     name: "LinkFolio",
-    text: "A link-in-bio app. Sign up, add your links and share one page you can customise. I built both ends: the REST API with JWT sign-in, and the dashboard people edit from.",
+    text: "My link-in-bio app. Sign up, add your links and share one page you can customise. I built both ends: the REST API with JWT sign-in, and the dashboard people edit from.",
     stack: "Next.js, React, Node.js, Express, MongoDB",
     live: "https://linkfolioo.netlify.app/",
     code: "https://github.com/Mohitpanjikar/LinkFolio",
@@ -200,22 +200,43 @@ export const projects = {
 };
 
 export const moreProjects = [
-  { name: "Unnati", text: "Stock market predictions with confidence scores and backtesting", href: "https://github.com/Mohitpanjikar/Unnati" },
-  { name: "Fishing Forecast", text: "Predicts illegal fishing from location and time data", href: "https://github.com/Mohitpanjikar/Fishing-Forecast" },
-  { name: "Interview prep CLI", text: "Practise DSA questions from the terminal", href: "https://github.com/Mohitpanjikar/command-line-interview-prep" },
-  { name: "Terraform modules", text: "EC2, S3 and remote state on AWS", href: "https://github.com/Mohitpanjikar/terraform-infrastructure" },
+  { name: "Unnati", text: "My stock market predictor, with confidence scores and backtesting", href: "https://github.com/Mohitpanjikar/Unnati" },
+  { name: "Fishing Forecast", text: "A project I worked on that predicts illegal fishing from location and time data", href: "https://github.com/Mohitpanjikar/Fishing-Forecast" },
+  { name: "Interview prep CLI", text: "My tool for practising DSA questions in the terminal", href: "https://github.com/Mohitpanjikar/command-line-interview-prep" },
+  { name: "Terraform modules", text: "My setup for EC2, S3 and remote state on AWS", href: "https://github.com/Mohitpanjikar/terraform-infrastructure" },
 ];
 
 export const channels = [
-  { name: "YouTube", text: "Company-wise interview breakdowns, core CS and placement strategy", href: links.youtube },
-  { name: "Topmate", text: "Mock interviews, 1:1 feedback and company-wise placement notes", href: links.topmate },
-  { name: "Telegram", text: "Off-campus jobs and internships for CS and IT students, posted daily", href: links.telegram },
-  { name: "Instagram", text: "@mohitxdecoded", href: links.instagram },
+  { name: "YouTube", text: "I break down interviews company by company, and cover core CS and placement strategy", href: links.youtube },
+  { name: "Topmate", text: "I run mock interviews and give 1:1 feedback", href: links.topmate },
+  { name: "Telegram", text: "I post off-campus jobs and internships for CS and IT students every day", href: links.telegram },
+  { name: "Instagram", text: "I’m @mohitxdecoded", href: links.instagram },
+];
+
+export type Testimonial = { name: string; role: string; quote: string; href?: string };
+/** From a signed letter dated June 2025. The scan stays off the site because it shows a phone number, an email and a signature. */
+export const recommendation: Testimonial = {
+  name: "Dr. Maheshwari Biradar", role: "Head of Department, Computer Science, D Y Patil International University. Letter of recommendation, June 2025",
+  quote: "I have closely mentored Mohit throughout his undergraduate journey and can confidently place him in the top 5% of students I’ve worked with.",
+};
+/** Whole sentences, word for word, from public LinkedIn comments and one Topmate review. */
+export const testimonials: Testimonial[] = [
+  { name: "Janhavi Umbre", role: "Student, D Y Patil International University", quote: "You were one of the best mentors one can have. Every topic explained by you stays clear and doubt free." },
+  { name: "Srushti Kadam", role: "MCA student, AI and Data Science", quote: "He not only taught us the academic syllabus but also guided us beyond it. His valuable guidance about placements and career development helped us understand real-world expectations." },
+  { name: "Topmate review", role: "November 2025", quote: "Great content really helped during my interview which eventually got me placed.", href: links.topmate },
+  { name: "Krunal Patil", role: "Student, D Y Patil International University", quote: "His ability to break down complex concepts into understandable components made the subject engaging and accessible." },
+  { name: "Mamta Tripathi", role: "MCA student, Artificial Intelligence", quote: "Your clear and structured teaching made complex concepts easy to understand." },
+  { name: "Samiksha Palav", role: "Student, D Y Patil International University", quote: "You are truly one of the best teachers we have had in our journey so far at DYPIU." },
+  { name: "Rahul Sonar", role: "MCA student, Cybersecurity", quote: "I learned a lot from you not just academically, but also in the way you explained concepts so clearly." },
+  { name: "Shrushti Chavan", role: "Comment on LinkedIn", quote: "Your teaching style stands out for its clarity, relevance, and real-world perspective." },
+  { name: "Nikita Hajbe", role: "Comment on LinkedIn", quote: "Your explanations were clear and easy to understand, and your support really helped us learn better." },
+  { name: "Maheshwari Patil", role: "Student, D Y Patil International University", quote: "Your teaching made learning easy and enjoyable. Grateful for the experience!" },
+  { name: "Deepti Gayakwad", role: "MCA student, AI and Data Science", quote: "It was great to learn some valuable skill that will help us in the near future." },
 ];
 
 export const stats = [
-  { value: 1000, label: "students mentored" },
-  { value: 1000, label: "DSA problems solved" },
+  { value: 1000, label: "students I’ve mentored" },
+  { value: 1000, label: "DSA problems I’ve solved" },
 ];
 
 export const skills: { group: string; items: string[] }[] = [
@@ -233,11 +254,3 @@ export const stickers: { name: string; logo: string }[] = [
   ["Oracle", "oracle.svg"], ["MySQL", "mysql.svg"], ["MongoDB", "mongodb.svg"], ["Redis", "redis.svg"],
   ["Git", "git.svg"], ["GitHub", "github.svg"], ["Kafka", "kafka.svg"], ["Azure DevOps", "azure-devops.svg"], ["Docker", "docker.svg"], ["Postman", "postman.svg"], ["AWS", "aws.svg"], ["GCP", "gcp.svg"], ["Vercel", "vercel.svg"],
 ].map(([name, file]) => ({ name, logo: `/logos/${file}` }));
-
-export const quiz = [
-  { q: "How long does binary search take on a sorted array?", o: ["O(1)", "O(log n)", "O(n)"], a: 1, why: "Every look throws away half of what’s left." },
-  { q: "Which data structure does breadth-first search use?", o: ["A stack", "A queue", "A heap"], a: 1, why: "First seen, first visited." },
-  { q: "What does the I in ACID stand for?", o: ["Integrity", "Indexing", "Isolation"], a: 2, why: "Transactions shouldn’t see each other’s half-done work." },
-  { q: "What’s the worst case for quick sort?", o: ["O(n²)", "O(n log n)", "O(n)"], a: 0, why: "Pick a bad pivot every single time and you get there." },
-  { q: "Which page replacement policy can’t be built in practice?", o: ["FIFO", "LRU", "Optimal"], a: 2, why: "It would need to know the future." },
-];

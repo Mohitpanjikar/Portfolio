@@ -41,11 +41,11 @@ export function Projects() {
     <section id="projects" className="py-16 sm:py-24 plain:py-10">
       <div className="col"><Question plain="Projects">What have you built?</Question></div>
       <div className="mx-auto mt-10 grid w-full max-w-[1040px] gap-10 px-5 md:grid-cols-2 md:gap-7 plain:mt-0 plain:max-w-[720px]">
-        <Card toy={<LinkFolioToy />} tape="var(--hi)" name={l.name} text={l.text} stack={l.stack}>
-          <a href={l.live} target="_blank" rel="noopener">Open the real app</a><a href={l.code} target="_blank" rel="noopener">Code</a>
-        </Card>
         <Card toy={<CommitToy />} tape="var(--note-p)" name={c.name} text={c.text} stack={c.stack}>
           <a href={c.code} target="_blank" rel="noopener">Read the code</a>
+        </Card>
+        <Card toy={<LinkFolioToy />} tape="var(--hi)" name={l.name} text={l.text} stack={l.stack}>
+          <a href={l.live} target="_blank" rel="noopener">Open the real app</a><a href={l.code} target="_blank" rel="noopener">Code</a>
         </Card>
       </div>
       <div className="col mt-14">

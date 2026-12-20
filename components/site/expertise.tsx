@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { ai, security, software } from "@/lib/data";
 import { Pen } from "./pen";
 import { Question } from "./question";
-import { MovingTools, Plate, Tools } from "./tech";
+import { MovingTools, Plate } from "./tech";
 import { Points } from "./work";
 
 function Track({ title, intro, children }: { title: string; intro: string; children: React.ReactNode }) {
@@ -80,17 +80,7 @@ export function Expertise() {
           </ul>
         </div>
         <div><Label>Security skills</Label><Points wide items={security.points} /></div>
-        <div>
-          <Label>Security tools</Label>
-          <dl>
-            {security.tools.map((g) => (
-              <div key={g.group} className="grid items-center gap-x-5 gap-y-3 border-t border-dashed py-4 first:border-0 first:pt-0 sm:grid-cols-[11rem_1fr] plain:py-1.5">
-                <dt className="leading-snug font-semibold">{g.group}</dt>
-                <dd><Tools items={g.items} label={g.group} /></dd>
-              </div>
-            ))}
-          </dl>
-        </div>
+        <MovingTools reverse title="Security tools" items={security.tools.flatMap((g) => g.items)} />
       </Track>
     </section>
   );

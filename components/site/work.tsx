@@ -24,7 +24,7 @@ export function Work() {
                   <Points items={j.points} />
                 </details>
                 <div className="dull mt-3"><Points items={j.points} /></div>
-                <div className="mt-3"><Tools items={j.tools} as="badges" label={`Tools used at ${j.company}`} /></div>
+                <div className="mt-3"><Tools items={j.tools} label={`Tools used at ${j.company}`} /></div>
               </div>
             </article>
           ))}

@@ -1,4 +1,5 @@
 "use client";
+import { Download } from "lucide-react";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { channels, links, stats } from "@/lib/data";
 import { useCalm, usePlain } from "@/lib/store";
@@ -6,6 +7,7 @@ import { Pen } from "./pen";
 import { Rows } from "./projects";
 import { Question } from "./question";
 import { Quiz } from "./quiz";
+import { Testimonials } from "./testimonials";
 
 const group = new Intl.NumberFormat("en-US");
 
@@ -30,10 +32,18 @@ export function Teaching() {
           ))}
         </dl>
         <Rows items={channels} />
-        <figure className="mt-12">
-          <blockquote className="max-w-[24em] font-serif text-[26px] leading-[1.25] tracking-[-0.01em] text-balance italic">“Great content really helped during my interview which eventually got me placed.”</blockquote>
-          <figcaption className="mt-3 text-sm text-soft">Topmate review, November 2025. <a href={links.topmate} target="_blank" rel="noopener" className="underline hover:text-foreground">Read the rest</a></figcaption>
-        </figure>
+        {/* A sticky note that leads to the notes on Topmate */}
+        <a href={links.topmate} target="_blank" rel="noopener" className="group relative mt-10 flex w-fit max-w-full -rotate-1 items-center gap-5 bg-note-y px-6 py-5 text-[#14171f] no-underline shadow-[0_16px_28px_-20px_rgb(20_40_90/.7)] transition-transform hover:-translate-y-0.5 hover:rotate-0 plain:mt-4 plain:rotate-0 plain:bg-transparent plain:p-0 plain:text-foreground plain:underline plain:shadow-none">
+          <span aria-hidden className="fun absolute -top-3 left-8 h-6 w-20 -rotate-3 bg-note-p opacity-90" />
+          <span className="leading-snug">
+            <b className="block text-[19px] font-semibold">Download my notes for your next interview</b>
+            <span className="text-[15px] opacity-75">Company-wise placement notes, on Topmate</span>
+          </span>
+          <Download aria-hidden className="fun size-6 shrink-0 transition-transform group-hover:translate-y-0.5" />
+        </a>
+      </div>
+      <Testimonials />
+      <div className="col">
         <Quiz />
       </div>
     </section>

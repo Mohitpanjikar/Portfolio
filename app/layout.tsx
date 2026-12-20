@@ -7,7 +7,7 @@ const newsreader = Newsreader({ variable: "--font-newsreader", subsets: ["latin"
 const kalam = Kalam({ variable: "--font-kalam", subsets: ["latin"], weight: ["400", "700"] });
 
 const description =
-  "Mohit Panjikar is a software developer in Pune who works on banking software, AI tooling and application security, and teaches data structures, algorithms and interview prep.";
+  "I’m Mohit Panjikar, a software developer in Pune. I work on banking software, AI tooling and application security, and I teach data structures, algorithms and interview prep.";
 
 export const metadata: Metadata = {
   title: "Mohit Panjikar | Software Developer in Pune",

@@ -28,6 +28,15 @@
   --lane-3: #12a594;
   --lane-4: #ffb200;
   --lane-5: #8f4dff;
+  --link-async: #f07a00;
+  --layer-1: #3d63ff;
+  --layer-2: #18a3c9;
+  --layer-3: #f0506a;
+  --layer-4: #8a5cf6;
+  --layer-5: #f59e0b;
+  --layer-6: #14a884;
+  --layer-7: #e0559f;
+  --layer-8: #64748b;
 }
 .dark {
   color-scheme: dark;
@@ -45,6 +54,15 @@
   --lane-3: #7fe0cf;
   --lane-4: #ffe08a;
   --lane-5: #cdb0ff;
+  --link-async: #ffab5c;
+  --layer-1: #7d9bff;
+  --layer-2: #5cc4e0;
+  --layer-3: #ff8598;
+  --layer-4: #b194ff;
+  --layer-5: #ffc65c;
+  --layer-6: #5fd3b5;
+  --layer-7: #f58fc3;
+  --layer-8: #94a3b8;
 }
 :root, .dark {
   --card: var(--page);
@@ -160,10 +178,14 @@ html:not(.plain) .dull { display: none !important; }
 .drift[data-reverse] .drift-track { animation-direction: reverse; }
 .drift[data-paused] .drift-track { animation-play-state: paused; }
 @media (hover: hover) { .drift:hover .drift-track { animation-play-state: paused; } }
+.drift-quotes .drift-track { animation-duration: 95s; }
+.drift:focus-within .drift-track { animation-play-state: paused; }
 @keyframes drift { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .drift { mask-image: none; }
   .drift-track { width: auto; animation: none; }
   .drift-track ul { flex-wrap: wrap; flex-shrink: 1; row-gap: 16px; }
   .drift-track ul[aria-hidden] { display: none; }
+  .drift-quotes { overflow-x: auto; }
+  .drift-quotes .drift-track ul { flex-wrap: nowrap; flex-shrink: 0; }
 }
