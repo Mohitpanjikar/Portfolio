@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "lenis/dist/lenis.css";
+
+@custom-variant dark (&:is(.dark *));
+@custom-variant plain (&:is(.plain *));
+
+/* Light: a maths notebook. Dark: a neutral dark mode. */
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #14171f;
+  --page: #ffffff;
+  --soft: #5d6372;
+  --grid: #dbe7f6;
+  --rule: #d3dae5;
+  --pen: #2443d6;
+  --mark: #cf2a2a;
+  --hi: #ffe95c;
+  --note-y: #fdf0a0;
+  --note-p: #fbd5e2;
+  --note-b: #cfe1ff;
+  --note-g: #d0f0c8;
+  --note-o: #ffdcb5;
+  --lane-1: #2f55ff;
+  --lane-2: #ff4d6d;
+  --lane-3: #12a594;
+  --lane-4: #ffb200;
+  --lane-5: #8f4dff;
+}
+.dark {
+  color-scheme: dark;
+  --background: #0f1013;
+  --foreground: #f2f3f5;
+  --page: #17191d;
+  --soft: #a3a8b3;
+  --grid: #1d2025;
+  --rule: #2e323a;
+  --pen: #8fb0ff;
+  --mark: #ff8f85;
+  --hi: #6b5a10;
+  --lane-1: #8fb3ff;
+  --lane-2: #ff9aa9;
+  --lane-3: #7fe0cf;
+  --lane-4: #ffe08a;
+  --lane-5: #cdb0ff;
+}
+:root, .dark {
+  --card: var(--page);
+  --card-foreground: var(--foreground);
+  --popover: var(--page);
+  --popover-foreground: var(--foreground);
+  --primary: var(--foreground);
+  --primary-foreground: var(--background);
+  --secondary: color-mix(in srgb, var(--foreground) 6%, var(--background));
+  --secondary-foreground: var(--foreground);
+  --muted: color-mix(in srgb, var(--foreground) 6%, var(--background));
+  --muted-foreground: var(--soft);
+  --accent: color-mix(in srgb, var(--foreground) 6%, var(--background));
+  --accent-foreground: var(--foreground);
+  --destructive: var(--mark);
+  --border: var(--rule);
+  --input: var(--rule);
+  --ring: var(--pen);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-page: var(--page);
+  --color-soft: var(--soft);
+  --color-grid: var(--grid);
+  --color-rule: var(--rule);
+  --color-pen: var(--pen);
+  --color-mark: var(--mark);
+  --color-hi: var(--hi);
+  --color-note-y: var(--note-y);
+  --color-note-p: var(--note-p);
+  --color-note-b: var(--note-b);
+  --color-note-g: var(--note-g);
+  --color-note-o: var(--note-o);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-hand: var(--font-kalam), "Segoe Print", cursive;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; min-width: 0; }
+  html { @apply font-sans; scroll-padding-top: 40px; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-background text-foreground; font-size: 17px; line-height: 1.65; overflow-x: clip; }
+  a { text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+  button:not(:disabled), [role="button"] { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; }
+}
+
+@utility paper-grid {
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+@utility col {
+  width: 100%;
+  max-width: 720px;
+  margin-inline: auto;
+  padding-inline: max(20px, env(safe-area-inset-left));
+}
+@utility wide {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: max(20px, env(safe-area-inset-left));
+}
+/* Sticky notes and photos keep dark ink in both themes */
+@utility on-paper { color: #14171f; }
+
+/* Plain mode: the same content as a straight CV */
+.plain .fun { display: none !important; }
+html:not(.plain) .dull { display: none !important; }
+
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::selection { background: var(--hi); color: var(--foreground); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+/* Expandable cards grow open where the browser can animate to auto height */
+@supports (interpolate-size: allow-keywords) {
+  .unfold { interpolate-size: allow-keywords; }
+  .unfold::details-content { height: 0; overflow: clip; transition: height 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), content-visibility 0.32s allow-discrete; }
+  .unfold[open]::details-content { height: auto; }
+}
+@media print { .no-print { display: none !important; } }
+
+/* Moving logo rows: right to left, or the other way with data-reverse. They wait while you point at it. */
+.drift { overflow: hidden; padding-block: 6px; mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.drift-track { display: flex; width: max-content; animation: drift 38s linear infinite; }
+.drift-track ul { display: flex; flex-shrink: 0; }
+.drift[data-reverse] .drift-track { animation-direction: reverse; }
+.drift[data-paused] .drift-track { animation-play-state: paused; }
+@media (hover: hover) { .drift:hover .drift-track { animation-play-state: paused; } }
+@keyframes drift { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .drift { mask-image: none; }
+  .drift-track { width: auto; animation: none; }
+  .drift-track ul { flex-wrap: wrap; flex-shrink: 1; row-gap: 16px; }
+  .drift-track ul[aria-hidden] { display: none; }
+}
